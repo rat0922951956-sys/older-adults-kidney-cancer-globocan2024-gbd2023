@@ -1,0 +1,9 @@
+location,sex,measure,year,projected_cases,projected_pop,scenario,iso3
+Global,Both,Incidence,2050,417383.79596631374,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Mortality,2050,200807.64634062143,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+China,Both,Incidence,2050,62406.88497464278,389677404,Demographic_projection_UN_WPP2024,CHN
+China,Both,Mortality,2050,36237.33372819702,389677404,Demographic_projection_UN_WPP2024,CHN
+India,Both,Incidence,2050,13841.537861045294,246629256,Demographic_projection_UN_WPP2024,IND
+India,Both,Mortality,2050,7625.627488004515,246629256,Demographic_projection_UN_WPP2024,IND
+United States of America,Both,Incidence,2050,54552.30144275054,88016548,Demographic_projection_UN_WPP2024,USA
+United States of America,Both,Mortality,2050,18835.975257248527,88016548,Demographic_projection_UN_WPP2024,USA
